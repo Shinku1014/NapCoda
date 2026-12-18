@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NapCoda</string>
+    <string name="app_subtitle">午休卡点音乐工具</string>
+    <string name="overlay_channel_name">NapCoda 悬浮控制</string>
+    <string name="overlay_notification_title">NapCoda 正在运行</string>
+    <string name="overlay_notification_text">悬浮控制窗已开启</string>
+    <string name="close">关闭</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="nap_background">#12121C</color>
+    <color name="nap_surface">#1F2030</color>
+    <color name="nap_accent">#B7A3FF</color>
+    <color name="nap_text">#F4F1FF</color>
+    <color name="nap_muted">#B8B4C9</color>
+</resources>

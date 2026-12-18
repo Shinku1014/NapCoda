@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.NapCoda" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nap_accent</item>
+        <item name="colorPrimaryVariant">@color/nap_accent</item>
+        <item name="colorSecondary">@color/nap_accent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/nap_background</item>
+        <item name="android:navigationBarColor">@color/nap_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/nap_background</item>
+    </style>
+    <style name="Theme.NapCoda.Translucent" parent="Theme.NapCoda">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

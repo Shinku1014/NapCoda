@@ -1,0 +1,6 @@
+.gradle/
+build/
+app/build/
+local.properties
+.codex-tasks/
+.DS_Store
